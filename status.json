@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T23:31:24+00:00",
+ "generated_at": "2026-11-30T00:02:17+00:00",
  "retry_window_minutes": 100,
  "channels": [
   {
@@ -12,14 +12,22 @@
     "1": "22:00",
     "2": "00:00"
    },
-   "next_run_utc": "2026-11-30T00:00:00+00:00",
-   "next_run_slot": 2,
+   "next_run_utc": "2026-11-30T22:00:00+00:00",
+   "next_run_slot": 1,
    "library": {
     "failed_permanent": 3,
-    "uploaded": 179
+    "uploaded": 180
    },
-   "tracked": 182,
+   "tracked": 183,
    "uploads": [
+    {
+     "tiktok_id": "7709868378499910919",
+     "title": "Balance your seven chakras with these 7 yoga poses. \ud83e\uddd8\u200d\u2640\ufe0f Each chakra ...",
+     "tiktok_views": 348600,
+     "youtube_id": "dX7Roo1NzQs",
+     "slot": 2,
+     "at": "2026-11-30T00:02:16+00:00"
+    },
     {
      "tiktok_id": "7713633302673919250",
      "title": "Anterior Pelvic Tilt? Try These 5 Yoga Poses! Practice these simple y...",
@@ -251,17 +259,16 @@
      "youtube_id": "KzmtPED7-k0",
      "slot": 1,
      "at": "2026-11-15T22:02:03+00:00"
-    },
-    {
-     "tiktok_id": "7678251414363278613",
-     "title": "Hair fall? Do these 6 yoga poses daily! \ud83e\uddd8\u200d\u2640\ufe0f\u2728 Hold each pose for 20\u20133...",
-     "tiktok_views": 577400,
-     "youtube_id": "LZPz0qIE-iU",
-     "slot": 2,
-     "at": "2026-11-15T00:02:44+00:00"
     }
    ],
    "runs": [
+    {
+     "date": "2026-11-30",
+     "slot": 2,
+     "status": "success",
+     "message": "uploaded 7709868378499910919",
+     "at": "2026-11-30T00:02:16+00:00"
+    },
     {
      "date": "2026-11-29",
      "slot": 1,
@@ -674,20 +681,18 @@
      "status": "success",
      "message": "uploaded 7702061843308662036",
      "at": "2026-10-31T22:02:14+00:00"
-    },
-    {
-     "date": "2026-10-31",
-     "slot": 2,
-     "status": "success",
-     "message": "uploaded 7699042532507782420",
-     "at": "2026-10-31T00:02:19+00:00"
     }
    ],
    "days": [
     {
+     "date": "2026-11-30",
+     "uploaded": 1,
+     "due": 0
+    },
+    {
      "date": "2026-11-29",
      "uploaded": 2,
-     "due": 1
+     "due": 2
     },
     {
      "date": "2026-11-28",
@@ -746,11 +751,6 @@
     },
     {
      "date": "2026-11-17",
-     "uploaded": 2,
-     "due": 2
-    },
-    {
-     "date": "2026-11-16",
      "uploaded": 2,
      "due": 2
     }
