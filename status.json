@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:31:21+00:00",
+ "generated_at": "2026-12-02T00:02:20+00:00",
  "retry_window_minutes": 100,
  "channels": [
   {
@@ -12,14 +12,22 @@
     "1": "22:00",
     "2": "00:00"
    },
-   "next_run_utc": "2026-12-02T00:00:00+00:00",
-   "next_run_slot": 2,
+   "next_run_utc": "2026-12-02T22:00:00+00:00",
+   "next_run_slot": 1,
    "library": {
     "failed_permanent": 3,
-    "uploaded": 183
+    "uploaded": 184
    },
-   "tracked": 186,
+   "tracked": 187,
    "uploads": [
+    {
+     "tiktok_id": "7698363226802933012",
+     "title": "Planning for a baby ? Do this 10 minutes before sleep #planningforbab...",
+     "tiktok_views": 323400,
+     "youtube_id": "n03PYZ-Mdio",
+     "slot": 2,
+     "at": "2026-12-02T00:02:18+00:00"
+    },
     {
      "tiktok_id": "7714315127226371336",
      "title": "Suffering from urine leakage? Try these 4 gentle yoga exercises to su...",
@@ -251,17 +259,16 @@
      "youtube_id": "MxRdDGohnIs",
      "slot": 1,
      "at": "2026-11-17T22:02:26+00:00"
-    },
-    {
-     "tiktok_id": "7682347203049868565",
-     "title": "Do you experience urine leakage while coughing, sneezing, exercising,...",
-     "tiktok_views": 512500,
-     "youtube_id": "1Ech3O36NgE",
-     "slot": 2,
-     "at": "2026-11-17T00:02:46+00:00"
     }
    ],
    "runs": [
+    {
+     "date": "2026-12-02",
+     "slot": 2,
+     "status": "success",
+     "message": "uploaded 7698363226802933012",
+     "at": "2026-12-02T00:02:18+00:00"
+    },
     {
      "date": "2026-12-01",
      "slot": 1,
@@ -674,20 +681,18 @@
      "status": "success",
      "message": "uploaded 7703590523017137414",
      "at": "2026-11-02T22:02:29+00:00"
-    },
-    {
-     "date": "2026-11-02",
-     "slot": 2,
-     "status": "success",
-     "message": "uploaded 7700421674390326529",
-     "at": "2026-11-02T00:02:24+00:00"
     }
    ],
    "days": [
     {
+     "date": "2026-12-02",
+     "uploaded": 1,
+     "due": 0
+    },
+    {
      "date": "2026-12-01",
      "uploaded": 2,
-     "due": 1
+     "due": 2
     },
     {
      "date": "2026-11-30",
@@ -746,11 +751,6 @@
     },
     {
      "date": "2026-11-19",
-     "uploaded": 2,
-     "due": 2
-    },
-    {
-     "date": "2026-11-18",
      "uploaded": 2,
      "due": 2
     }
