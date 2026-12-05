@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T23:31:20+00:00",
+ "generated_at": "2026-12-05T00:02:29+00:00",
  "retry_window_minutes": 100,
  "channels": [
   {
@@ -12,14 +12,22 @@
     "1": "22:00",
     "2": "00:00"
    },
-   "next_run_utc": "2026-12-05T00:00:00+00:00",
-   "next_run_slot": 2,
+   "next_run_utc": "2026-12-05T22:00:00+00:00",
+   "next_run_slot": 1,
    "library": {
     "failed_permanent": 3,
-    "uploaded": 189
+    "uploaded": 190
    },
-   "tracked": 192,
+   "tracked": 193,
    "uploads": [
+    {
+     "tiktok_id": "7683455388376698133",
+     "title": "Can\u2019t Do Padmasana (Lotus Pose)? \ud83e\udeb7 Try These Steps! Don\u2019t force your ...",
+     "tiktok_views": 311100,
+     "youtube_id": "-1xvh_sb3fk",
+     "slot": 2,
+     "at": "2026-12-05T00:02:27+00:00"
+    },
     {
      "tiktok_id": "7715488851979963655",
      "title": "Avoid overusing painkillers during periods. \u2764\ufe0f Taking painkillers too...",
@@ -251,17 +259,16 @@
      "youtube_id": "fo2ftoQOnkI",
      "slot": 1,
      "at": "2026-11-20T22:02:14+00:00"
-    },
-    {
-     "tiktok_id": "7687562949115923733",
-     "title": "On your demand \u2764\ufe0f An easy seated back-fat exercise for those who find...",
-     "tiktok_views": 435800,
-     "youtube_id": "oaq2ngWqHjs",
-     "slot": 2,
-     "at": "2026-11-20T00:03:09+00:00"
     }
    ],
    "runs": [
+    {
+     "date": "2026-12-05",
+     "slot": 2,
+     "status": "success",
+     "message": "uploaded 7683455388376698133",
+     "at": "2026-12-05T00:02:27+00:00"
+    },
     {
      "date": "2026-12-04",
      "slot": 1,
@@ -674,20 +681,18 @@
      "status": "success",
      "message": "uploaded 7704287859397758229",
      "at": "2026-11-05T22:02:29+00:00"
-    },
-    {
-     "date": "2026-11-05",
-     "slot": 2,
-     "status": "success",
-     "message": "uploaded 7701931083192880404",
-     "at": "2026-11-05T00:02:25+00:00"
     }
    ],
    "days": [
     {
+     "date": "2026-12-05",
+     "uploaded": 1,
+     "due": 0
+    },
+    {
      "date": "2026-12-04",
      "uploaded": 2,
-     "due": 1
+     "due": 2
     },
     {
      "date": "2026-12-03",
@@ -746,11 +751,6 @@
     },
     {
      "date": "2026-11-22",
-     "uploaded": 2,
-     "due": 2
-    },
-    {
-     "date": "2026-11-21",
      "uploaded": 2,
      "due": 2
     }
