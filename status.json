@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T11:42:41+00:00",
+ "generated_at": "2026-12-05T22:02:02+00:00",
  "retry_window_minutes": 100,
  "channels": [
   {
@@ -12,14 +12,22 @@
     "1": "22:00",
     "2": "00:00"
    },
-   "next_run_utc": "2026-12-05T22:00:00+00:00",
-   "next_run_slot": 1,
+   "next_run_utc": "2026-12-06T00:00:00+00:00",
+   "next_run_slot": 2,
    "library": {
     "failed_permanent": 3,
-    "uploaded": 190
+    "uploaded": 191
    },
-   "tracked": 193,
+   "tracked": 194,
    "uploads": [
+    {
+     "tiktok_id": "7715477292687936776",
+     "title": "Sciatica pain? Try this stretch #sciticapain #stretch #yogastretch #f...",
+     "tiktok_views": 171900,
+     "youtube_id": "aIgtssbkFbY",
+     "slot": 1,
+     "at": "2026-12-05T22:02:00+00:00"
+    },
     {
      "tiktok_id": "7683455388376698133",
      "title": "Can\u2019t Do Padmasana (Lotus Pose)? \ud83e\udeb7 Try These Steps! Don\u2019t force your ...",
@@ -251,17 +259,16 @@
      "youtube_id": "B6Q9tN6k5CA",
      "slot": 2,
      "at": "2026-11-21T00:02:35+00:00"
-    },
-    {
-     "tiktok_id": "7710236027675249938",
-     "title": "Practice these 3 yoga poses to support scalp blood circulation, nouri...",
-     "tiktok_views": 149800,
-     "youtube_id": "fo2ftoQOnkI",
-     "slot": 1,
-     "at": "2026-11-20T22:02:14+00:00"
     }
    ],
    "runs": [
+    {
+     "date": "2026-12-05",
+     "slot": 1,
+     "status": "success",
+     "message": "uploaded 7715477292687936776",
+     "at": "2026-12-05T22:02:00+00:00"
+    },
     {
      "date": "2026-12-05",
      "slot": 2,
@@ -674,19 +681,12 @@
      "status": "success",
      "message": "uploaded 7700900510597008661",
      "at": "2026-11-06T00:02:46+00:00"
-    },
-    {
-     "date": "2026-11-05",
-     "slot": 1,
-     "status": "success",
-     "message": "uploaded 7704287859397758229",
-     "at": "2026-11-05T22:02:29+00:00"
     }
    ],
    "days": [
     {
      "date": "2026-12-05",
-     "uploaded": 1,
+     "uploaded": 2,
      "due": 1
     },
     {
@@ -755,7 +755,7 @@
      "due": 2
     }
    ],
-   "live_since": "2026-11-05"
+   "live_since": "2026-11-06"
   }
  ]
 }
