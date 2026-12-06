@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T11:39:45+00:00",
+ "generated_at": "2026-12-06T22:02:14+00:00",
  "retry_window_minutes": 100,
  "channels": [
   {
@@ -12,14 +12,22 @@
     "1": "22:00",
     "2": "00:00"
    },
-   "next_run_utc": "2026-12-06T22:00:00+00:00",
-   "next_run_slot": 1,
+   "next_run_utc": "2026-12-07T00:00:00+00:00",
+   "next_run_slot": 2,
    "library": {
     "failed_permanent": 3,
-    "uploaded": 192
+    "uploaded": 193
    },
-   "tracked": 195,
+   "tracked": 196,
    "uploads": [
+    {
+     "tiktok_id": "7716172816600665362",
+     "title": "Can You Meditate Like a Shiva Yogi? \ud83d\udd31\ud83e\uddd8\u200d\u2640\ufe0f #ShivaYogi #ShivaYoga #Medi...",
+     "tiktok_views": 84000,
+     "youtube_id": "52YWdVCHtXk",
+     "slot": 1,
+     "at": "2026-12-06T22:02:12+00:00"
+    },
     {
      "tiktok_id": "7679852364739792149",
      "title": "Mahadev\u2019s Chakrasana \ud83d\udd31\ud83d\udd49\ufe0f Strength, balance & divine energy. \ud83d\ude4f #Mahade...",
@@ -251,17 +259,16 @@
      "youtube_id": "Yg4hSpkCm-w",
      "slot": 2,
      "at": "2026-11-22T00:04:16+00:00"
-    },
-    {
-     "tiktok_id": "7710591128361307400",
-     "title": "Yoga Meets Gym! \ud83e\uddd8\u200d\u2640\ufe0f\ud83d\udcaa Teaching My Gym Brother The Standing Forward Be...",
-     "tiktok_views": 104500,
-     "youtube_id": "onFMHr7VWgE",
-     "slot": 1,
-     "at": "2026-11-21T22:02:01+00:00"
     }
    ],
    "runs": [
+    {
+     "date": "2026-12-06",
+     "slot": 1,
+     "status": "success",
+     "message": "uploaded 7716172816600665362",
+     "at": "2026-12-06T22:02:12+00:00"
+    },
     {
      "date": "2026-12-06",
      "slot": 2,
@@ -674,19 +681,12 @@
      "status": "success",
      "message": "uploaded 7679351174860000532",
      "at": "2026-11-07T00:02:24+00:00"
-    },
-    {
-     "date": "2026-11-06",
-     "slot": 1,
-     "status": "success",
-     "message": "uploaded 7703524162240859413",
-     "at": "2026-11-06T22:02:21+00:00"
     }
    ],
    "days": [
     {
      "date": "2026-12-06",
-     "uploaded": 1,
+     "uploaded": 2,
      "due": 1
     },
     {
@@ -755,7 +755,7 @@
      "due": 2
     }
    ],
-   "live_since": "2026-11-06"
+   "live_since": "2026-11-07"
   }
  ]
 }
