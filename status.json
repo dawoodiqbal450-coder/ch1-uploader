@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T23:31:17+00:00",
+ "generated_at": "2026-12-06T00:02:21+00:00",
  "retry_window_minutes": 100,
  "channels": [
   {
@@ -12,14 +12,22 @@
     "1": "22:00",
     "2": "00:00"
    },
-   "next_run_utc": "2026-12-06T00:00:00+00:00",
-   "next_run_slot": 2,
+   "next_run_utc": "2026-12-06T22:00:00+00:00",
+   "next_run_slot": 1,
    "library": {
     "failed_permanent": 3,
-    "uploaded": 191
+    "uploaded": 192
    },
-   "tracked": 194,
+   "tracked": 195,
    "uploads": [
+    {
+     "tiktok_id": "7679852364739792149",
+     "title": "Mahadev\u2019s Chakrasana \ud83d\udd31\ud83d\udd49\ufe0f Strength, balance & divine energy. \ud83d\ude4f #Mahade...",
+     "tiktok_views": 311200,
+     "youtube_id": "ys6kWB6sOaU",
+     "slot": 2,
+     "at": "2026-12-06T00:02:18+00:00"
+    },
     {
      "tiktok_id": "7715477292687936776",
      "title": "Sciatica pain? Try this stretch #sciticapain #stretch #yogastretch #f...",
@@ -251,17 +259,16 @@
      "youtube_id": "onFMHr7VWgE",
      "slot": 1,
      "at": "2026-11-21T22:02:01+00:00"
-    },
-    {
-     "tiktok_id": "7688283764677594389",
-     "title": "Can\u2019t touch your toes? \ud83e\uddd8\u200d\u2640\ufe0f Try this simple step regularly to improve...",
-     "tiktok_views": 401000,
-     "youtube_id": "B6Q9tN6k5CA",
-     "slot": 2,
-     "at": "2026-11-21T00:02:35+00:00"
     }
    ],
    "runs": [
+    {
+     "date": "2026-12-06",
+     "slot": 2,
+     "status": "success",
+     "message": "uploaded 7679852364739792149",
+     "at": "2026-12-06T00:02:18+00:00"
+    },
     {
      "date": "2026-12-05",
      "slot": 1,
@@ -674,20 +681,18 @@
      "status": "success",
      "message": "uploaded 7703524162240859413",
      "at": "2026-11-06T22:02:21+00:00"
-    },
-    {
-     "date": "2026-11-06",
-     "slot": 2,
-     "status": "success",
-     "message": "uploaded 7700900510597008661",
-     "at": "2026-11-06T00:02:46+00:00"
     }
    ],
    "days": [
     {
+     "date": "2026-12-06",
+     "uploaded": 1,
+     "due": 0
+    },
+    {
      "date": "2026-12-05",
      "uploaded": 2,
-     "due": 1
+     "due": 2
     },
     {
      "date": "2026-12-04",
@@ -746,11 +751,6 @@
     },
     {
      "date": "2026-11-23",
-     "uploaded": 2,
-     "due": 2
-    },
-    {
-     "date": "2026-11-22",
      "uploaded": 2,
      "due": 2
     }
