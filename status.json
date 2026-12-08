@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:31:48+00:00",
+ "generated_at": "2026-12-08T00:02:33+00:00",
  "retry_window_minutes": 100,
  "channels": [
   {
@@ -12,14 +12,22 @@
     "1": "22:00",
     "2": "00:00"
    },
-   "next_run_utc": "2026-12-08T00:00:00+00:00",
-   "next_run_slot": 2,
+   "next_run_utc": "2026-12-08T22:00:00+00:00",
+   "next_run_slot": 1,
    "library": {
     "failed_permanent": 3,
-    "uploaded": 195
+    "uploaded": 196
    },
-   "tracked": 198,
+   "tracked": 199,
    "uploads": [
+    {
+     "tiktok_id": "7716163181676137736",
+     "title": "Yoga for Cervical Pain & Neck Stiffness \ud83e\uddd8\u200d\u2640\ufe0f Try these gentle yoga st...",
+     "tiktok_views": 298300,
+     "youtube_id": "d9PdR5YXSiY",
+     "slot": 2,
+     "at": "2026-12-08T00:02:31+00:00"
+    },
     {
      "tiktok_id": "7716595738670533894",
      "title": "Let\u2019s Fix Anterior Pelvic Tilt! \ud83e\uddd8\u200d\u2640\ufe0f Try these gentle yoga poses to s...",
@@ -251,17 +259,16 @@
      "youtube_id": "-x9uDahQPfo",
      "slot": 1,
      "at": "2026-11-23T22:02:10+00:00"
-    },
-    {
-     "tiktok_id": "7689023648769789204",
-     "title": "Try this simple movement regularly to support better circulation, mob...",
-     "tiktok_views": 373800,
-     "youtube_id": "zySNVcoHM1g",
-     "slot": 2,
-     "at": "2026-11-23T00:03:02+00:00"
     }
    ],
    "runs": [
+    {
+     "date": "2026-12-08",
+     "slot": 2,
+     "status": "success",
+     "message": "uploaded 7716163181676137736",
+     "at": "2026-12-08T00:02:31+00:00"
+    },
     {
      "date": "2026-12-07",
      "slot": 1,
@@ -674,20 +681,18 @@
      "status": "success",
      "message": "uploaded 7702048621692194069",
      "at": "2026-11-08T22:02:26+00:00"
-    },
-    {
-     "date": "2026-11-08",
-     "slot": 2,
-     "status": "success",
-     "message": "uploaded 7688674508940545300",
-     "at": "2026-11-08T00:02:58+00:00"
     }
    ],
    "days": [
     {
+     "date": "2026-12-08",
+     "uploaded": 1,
+     "due": 0
+    },
+    {
      "date": "2026-12-07",
      "uploaded": 2,
-     "due": 1
+     "due": 2
     },
     {
      "date": "2026-12-06",
@@ -746,11 +751,6 @@
     },
     {
      "date": "2026-11-25",
-     "uploaded": 2,
-     "due": 2
-    },
-    {
-     "date": "2026-11-24",
      "uploaded": 2,
      "due": 2
     }
