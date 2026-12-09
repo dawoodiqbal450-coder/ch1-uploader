@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:18:03+00:00",
+ "generated_at": "2026-12-09T22:02:27+00:00",
  "retry_window_minutes": 100,
  "channels": [
   {
@@ -12,14 +12,22 @@
     "1": "22:00",
     "2": "00:00"
    },
-   "next_run_utc": "2026-12-09T22:00:00+00:00",
-   "next_run_slot": 1,
+   "next_run_utc": "2026-12-10T00:00:00+00:00",
+   "next_run_slot": 2,
    "library": {
     "failed_permanent": 3,
-    "uploaded": 198
+    "uploaded": 199
    },
-   "tracked": 201,
+   "tracked": 202,
    "uploads": [
+    {
+     "tiktok_id": "7717323238137072914",
+     "title": "Anterior Pelvic Tilt? Try this simple stretch! \ud83e\uddd8\u200d\u2640\ufe0f Improve your flex...",
+     "tiktok_views": 30300,
+     "youtube_id": "KAO-0GS9Jmk",
+     "slot": 1,
+     "at": "2026-12-09T22:02:25+00:00"
+    },
     {
      "tiktok_id": "7710580748406754567",
      "title": "Learn how to do Standing Forward Bend Pose (Uttanasana) step by step....",
@@ -251,17 +259,16 @@
      "youtube_id": "lUSYWTpvpn4",
      "slot": 2,
      "at": "2026-11-25T00:02:41+00:00"
-    },
-    {
-     "tiktok_id": "7711639242564242696",
-     "title": "Struggling with Anterior Pelvic Tilt? This simple stretching exercise...",
-     "tiktok_views": 212100,
-     "youtube_id": "NcD7BUDbMFQ",
-     "slot": 1,
-     "at": "2026-11-24T22:02:00+00:00"
     }
    ],
    "runs": [
+    {
+     "date": "2026-12-09",
+     "slot": 1,
+     "status": "success",
+     "message": "uploaded 7717323238137072914",
+     "at": "2026-12-09T22:02:25+00:00"
+    },
     {
      "date": "2026-12-09",
      "slot": 2,
@@ -674,19 +681,12 @@
      "status": "success",
      "message": "uploaded 7699796379681525013",
      "at": "2026-11-10T00:02:46+00:00"
-    },
-    {
-     "date": "2026-11-09",
-     "slot": 1,
-     "status": "success",
-     "message": "uploaded 7706011405413027080",
-     "at": "2026-11-09T22:02:23+00:00"
     }
    ],
    "days": [
     {
      "date": "2026-12-09",
-     "uploaded": 1,
+     "uploaded": 2,
      "due": 1
     },
     {
@@ -755,7 +755,7 @@
      "due": 2
     }
    ],
-   "live_since": "2026-11-09"
+   "live_since": "2026-11-10"
   }
  ]
 }
