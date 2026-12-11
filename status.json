@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:31:29+00:00",
+ "generated_at": "2026-12-11T00:02:49+00:00",
  "retry_window_minutes": 100,
  "channels": [
   {
@@ -12,14 +12,22 @@
     "1": "22:00",
     "2": "00:00"
    },
-   "next_run_utc": "2026-12-11T00:00:00+00:00",
-   "next_run_slot": 2,
+   "next_run_utc": "2026-12-11T22:00:00+00:00",
+   "next_run_slot": 1,
    "library": {
     "failed_permanent": 3,
-    "uploaded": 201
+    "uploaded": 202
    },
-   "tracked": 204,
+   "tracked": 205,
    "uploads": [
+    {
+     "tiktok_id": "7680122498658192660",
+     "title": "If you\u2019re new to yoga and these poses feel difficult, try the beginne...",
+     "tiktok_views": 262000,
+     "youtube_id": "kERe2jwF790",
+     "slot": 2,
+     "at": "2026-12-11T00:02:47+00:00"
+    },
     {
      "tiktok_id": "7717708273935191314",
      "title": "Your organs need movement too! \ud83e\uddd8\u200d\u2640\ufe0f\u2764\ufe0f Try these gentle movements to s...",
@@ -251,17 +259,16 @@
      "youtube_id": "XGSlrz1v96A",
      "slot": 1,
      "at": "2026-11-26T22:02:04+00:00"
-    },
-    {
-     "tiktok_id": "7712091661848939794",
-     "title": "Lord Krishna Yoga Pose Challenge! \ud83e\udd9a Can you recreate this divine pose...",
-     "tiktok_views": 2200000,
-     "youtube_id": "mJ65qS0iGFI",
-     "slot": 2,
-     "at": "2026-11-26T00:02:07+00:00"
     }
    ],
    "runs": [
+    {
+     "date": "2026-12-11",
+     "slot": 2,
+     "status": "success",
+     "message": "uploaded 7680122498658192660",
+     "at": "2026-12-11T00:02:47+00:00"
+    },
     {
      "date": "2026-12-10",
      "slot": 1,
@@ -674,20 +681,18 @@
      "status": "success",
      "message": "uploaded 7701909107023891732",
      "at": "2026-11-11T22:02:11+00:00"
-    },
-    {
-     "date": "2026-11-11",
-     "slot": 2,
-     "status": "success",
-     "message": "uploaded 7683062196594609428",
-     "at": "2026-11-11T00:02:04+00:00"
     }
    ],
    "days": [
     {
+     "date": "2026-12-11",
+     "uploaded": 1,
+     "due": 0
+    },
+    {
      "date": "2026-12-10",
      "uploaded": 2,
-     "due": 1
+     "due": 2
     },
     {
      "date": "2026-12-09",
@@ -746,11 +751,6 @@
     },
     {
      "date": "2026-11-28",
-     "uploaded": 2,
-     "due": 2
-    },
-    {
-     "date": "2026-11-27",
      "uploaded": 2,
      "due": 2
     }
