@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T14:08:37+00:00",
+ "generated_at": "2026-12-16T22:02:12+00:00",
  "retry_window_minutes": 100,
  "channels": [
   {
@@ -12,14 +12,22 @@
     "1": "22:00",
     "2": "00:00"
    },
-   "next_run_utc": "2026-12-16T22:00:00+00:00",
-   "next_run_slot": 1,
+   "next_run_utc": "2026-12-17T00:00:00+00:00",
+   "next_run_slot": 2,
    "library": {
     "failed_permanent": 3,
-    "uploaded": 212
+    "uploaded": 213
    },
-   "tracked": 215,
+   "tracked": 216,
    "uploads": [
+    {
+     "tiktok_id": "7719862462513679634",
+     "title": "Struggling with constipation or feeling stressed and overwhelmed? Try...",
+     "tiktok_views": 39000,
+     "youtube_id": "l5zeSRAiZIU",
+     "slot": 1,
+     "at": "2026-12-16T22:02:10+00:00"
+    },
     {
      "tiktok_id": "7680815470957677844",
      "title": "Still haven\u2019t tried this VIRAL Narasimha Bhagwan pose? \ud83e\udd81\ud83d\udd25 Try it & fe...",
@@ -251,17 +259,16 @@
      "youtube_id": "n03PYZ-Mdio",
      "slot": 2,
      "at": "2026-12-02T00:02:18+00:00"
-    },
-    {
-     "tiktok_id": "7714315127226371336",
-     "title": "Suffering from urine leakage? Try these 4 gentle yoga exercises to su...",
-     "tiktok_views": 595100,
-     "youtube_id": "75pmpOQUe5k",
-     "slot": 1,
-     "at": "2026-12-01T22:02:45+00:00"
     }
    ],
    "runs": [
+    {
+     "date": "2026-12-16",
+     "slot": 1,
+     "status": "success",
+     "message": "uploaded 7719862462513679634",
+     "at": "2026-12-16T22:02:10+00:00"
+    },
     {
      "date": "2026-12-16",
      "slot": 2,
@@ -674,19 +681,12 @@
      "status": "success",
      "message": "uploaded 7682347203049868565",
      "at": "2026-11-17T00:02:46+00:00"
-    },
-    {
-     "date": "2026-11-16",
-     "slot": 1,
-     "status": "success",
-     "message": "uploaded 7708797562194562311",
-     "at": "2026-11-16T22:02:10+00:00"
     }
    ],
    "days": [
     {
      "date": "2026-12-16",
-     "uploaded": 1,
+     "uploaded": 2,
      "due": 1
     },
     {
@@ -755,7 +755,7 @@
      "due": 2
     }
    ],
-   "live_since": "2026-11-16"
+   "live_since": "2026-11-17"
   }
  ]
 }
