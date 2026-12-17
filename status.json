@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:31:51+00:00",
+ "generated_at": "2026-12-17T22:01:53+00:00",
  "retry_window_minutes": 100,
  "channels": [
   {
@@ -12,14 +12,22 @@
     "1": "22:00",
     "2": "00:00"
    },
-   "next_run_utc": "2026-12-17T22:00:00+00:00",
-   "next_run_slot": 1,
+   "next_run_utc": "2026-12-18T00:00:00+00:00",
+   "next_run_slot": 2,
    "library": {
     "failed_permanent": 3,
-    "uploaded": 214
+    "uploaded": 215
    },
-   "tracked": 217,
+   "tracked": 218,
    "uploads": [
+    {
+     "tiktok_id": "7720291484926446866",
+     "title": "Anterior Pelvic Tilt? Try this simple stretching exercise to support ...",
+     "tiktok_views": 15000,
+     "youtube_id": "c1JXc4UGhsA",
+     "slot": 1,
+     "at": "2026-12-17T22:01:51+00:00"
+    },
     {
      "tiktok_id": "7718043108612607239",
      "title": "High Blood Sugar? Try These Exercises After Meals! \u2764\ufe0f Do 50 reps of e...",
@@ -251,17 +259,16 @@
      "youtube_id": "dTNoKzH_kk8",
      "slot": 2,
      "at": "2026-12-03T00:02:08+00:00"
-    },
-    {
-     "tiktok_id": "7714742140114390280",
-     "title": "Working on posture correction and uneven hips? \u2764\ufe0f Try this simple yog...",
-     "tiktok_views": 20400,
-     "youtube_id": "vJOcS14Nh44",
-     "slot": 1,
-     "at": "2026-12-02T22:02:07+00:00"
     }
    ],
    "runs": [
+    {
+     "date": "2026-12-17",
+     "slot": 1,
+     "status": "success",
+     "message": "uploaded 7720291484926446866",
+     "at": "2026-12-17T22:01:51+00:00"
+    },
     {
      "date": "2026-12-17",
      "slot": 2,
@@ -674,19 +681,12 @@
      "status": "success",
      "message": "uploaded 7690888486324342037",
      "at": "2026-11-18T00:02:42+00:00"
-    },
-    {
-     "date": "2026-11-17",
-     "slot": 1,
-     "status": "success",
-     "message": "uploaded 7699430388107775253",
-     "at": "2026-11-17T22:02:26+00:00"
     }
    ],
    "days": [
     {
      "date": "2026-12-17",
-     "uploaded": 1,
+     "uploaded": 2,
      "due": 1
     },
     {
@@ -755,7 +755,7 @@
      "due": 2
     }
    ],
-   "live_since": "2026-11-17"
+   "live_since": "2026-11-18"
   }
  ]
 }
