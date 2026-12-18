@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T23:31:22+00:00",
+ "generated_at": "2026-12-18T00:02:10+00:00",
  "retry_window_minutes": 100,
  "channels": [
   {
@@ -12,14 +12,22 @@
     "1": "22:00",
     "2": "00:00"
    },
-   "next_run_utc": "2026-12-18T00:00:00+00:00",
-   "next_run_slot": 2,
+   "next_run_utc": "2026-12-18T22:00:00+00:00",
+   "next_run_slot": 1,
    "library": {
     "failed_permanent": 3,
-    "uploaded": 215
+    "uploaded": 216
    },
-   "tracked": 218,
+   "tracked": 219,
    "uploads": [
+    {
+     "tiktok_id": "7687126772323863828",
+     "title": "Trying to improve your forward bend? \ud83e\uddd8\u200d\u2640\ufe0f Follow the same easy steps ...",
+     "tiktok_views": 145600,
+     "youtube_id": "1izdO1ogcQQ",
+     "slot": 2,
+     "at": "2026-12-18T00:02:07+00:00"
+    },
     {
      "tiktok_id": "7720291484926446866",
      "title": "Anterior Pelvic Tilt? Try this simple stretching exercise to support ...",
@@ -251,17 +259,16 @@
      "youtube_id": "V1TjvJRw7G0",
      "slot": 1,
      "at": "2026-12-03T22:02:35+00:00"
-    },
-    {
-     "tiktok_id": "7714283851408821522",
-     "title": "This is a simple wall-supported stretching exercise designed to impro...",
-     "tiktok_views": 819600,
-     "youtube_id": "dTNoKzH_kk8",
-     "slot": 2,
-     "at": "2026-12-03T00:02:08+00:00"
     }
    ],
    "runs": [
+    {
+     "date": "2026-12-18",
+     "slot": 2,
+     "status": "success",
+     "message": "uploaded 7687126772323863828",
+     "at": "2026-12-18T00:02:07+00:00"
+    },
     {
      "date": "2026-12-17",
      "slot": 1,
@@ -674,20 +681,18 @@
      "status": "success",
      "message": "uploaded 7709550502165515538",
      "at": "2026-11-18T22:02:29+00:00"
-    },
-    {
-     "date": "2026-11-18",
-     "slot": 2,
-     "status": "success",
-     "message": "uploaded 7690888486324342037",
-     "at": "2026-11-18T00:02:42+00:00"
     }
    ],
    "days": [
     {
+     "date": "2026-12-18",
+     "uploaded": 1,
+     "due": 0
+    },
+    {
      "date": "2026-12-17",
      "uploaded": 2,
-     "due": 1
+     "due": 2
     },
     {
      "date": "2026-12-16",
@@ -746,11 +751,6 @@
     },
     {
      "date": "2026-12-05",
-     "uploaded": 2,
-     "due": 2
-    },
-    {
-     "date": "2026-12-04",
      "uploaded": 2,
      "due": 2
     }
